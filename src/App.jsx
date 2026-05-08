@@ -18,37 +18,38 @@ export default function LoveScrollSite() {
     {
       title: "Open when you hate me",
       content:
-        "Maybe we fought. Maybe I disappointed you. Maybe loving me feels exhausting sometimes. But before anger convinces you that what we have means nothing, remember this: we were never fake.",
+        "Maybe we fought.Maybe I disappointed you.Maybe loving me feels exhausting sometimes.But before anger convinces you that what we have means nothing, remember this:we were never fake.Nobody stays awake till 4 in the morning talking to someone they don’t deeply feel for.Nobody memorizes someone’s eyes, their smell, the way they place their hands, if it didn’t matter.You are precious to me in ways I don’t even know how to explain properly.So even if you’re mad, please don’t forget—behind every argument, there’s still a girl who loves hearing you laugh more than anything.",
     },
 
     {
       title: "Open when you want to kiss me",
       content:
-        "Then kiss me like you missed me for years. Kiss me the way your eyes already do when you look at me for too long.",
+        "hen kiss me like you missed me for years.Kiss me the way your eyes already do when you look at me for too long.The way your hands quietly pull me closer without saying anything.You know my favorite moments?Those tiny pauses before we kiss.When the whole world goes silent for one second and it’s just us breathing the same air.I swear, every time you’re near me, self-control disappears.And honestly?I don’t even want to control it with you.",
     },
 
     {
       title: "Open when you feel sad",
       content:
-        "Come here for a second. I know life gets heavy sometimes. But please don’t be too harsh on yourself.",
+        "Come here for a second.I know life gets heavy sometimes.I know your mind probably becomes too loud when you’re alone.But I need you to remember that your existence makes someone’s world softer. Mine.You made ordinary moments feel beautiful.Late-night talks. Random silence. Looking at each other without speaking.You turned those into memories I’ll carry forever.So please don’t be too harsh on yourself.Rest. Drink water. Sleep properly for once.And if nobody reminded you today;you deserve love gently, not conditionally..",
     },
 
     {
       title: "Open when you want to be expressive",
       content:
-        "Tell me everything. The messy thoughts. The overthinking. The soft things. I want the real version of you.",
+        "Tell me everything.The messy thoughts. The overthinking. The jealousy. The soft things. The ugly things.I don’t want only the polished version of you.I want the real one.Tell me when you miss me.Tell me when you’re scared.Tell me when you suddenly remembered my touch in the middle of the day.Because the truth is…I notice everything about you too.The way your eyes change when you care.The softness in your voice when you’re tired.The tiny moments where you love without saying the word itself.And I think that’s my favorite version of love.",
     },
 
     {
       title: "Open when you like someone else",
       content:
-        "I won’t lie and say this wouldn’t hurt me. It would. Deeply. But I’ll still wish happiness for you.",
+        "I won’t lie and say this wouldn’t hurt me.It would. Deeply.Because you became special in a way I never planned for.You became part of my routine, my comfort, my safe place.But if one day your heart chooses someone else, I hope they hold you carefully.I hope they notice the little things about you the way I do.I hope they understand how lovable you are beneath all your walls.And selfishly… I hope somewhere inside you, there will always be a small corner that remembers me.Our late-night talks.Our closeness.The way we made time disappear together.Because no matter what happens, what we had was real to me.
+",
     },
 
     {
       title: "Open when you genuinely feel that you love me",
       content:
-        "Then come close and say it softly. Not perfectly. Just honestly.",
+        "Then come close and say it softly.Not dramatically. Not perfectly. Just honestly.Because I think I’ve loved you quietly for a long time already.In every moment I noticed your scent before anyone else.In every second my hands naturally reached for you.In every peaceful silence beside you that felt more comforting than words ever could.I know maybe there isn’t a future waiting for us.Maybe life is complicated. Maybe timing is cruel.But love doesn’t always ask for forever to become real.Some people become unforgettable even without promises.And you…you are one of those people for me..",
     },
   ];
 
@@ -260,11 +261,12 @@ export default function LoveScrollSite() {
               </h3>
 
               <ul className="space-y-4 text-2xl">
-                <li>• When you doubt yourself</li>
-                <li>• Seeing you sad</li>
+                <li>• When you like someone else</li>
+                <li>• when u get angry </li>
                 <li>• Distance between us</li>
                 <li>• When we stop talking suddenly</li>
                 <li>• Days that feel empty without you</li>
+                <li>• when u say i am bakwas/gussail/desperate </li>
               </ul>
 
             </div>
